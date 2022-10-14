@@ -28,4 +28,5 @@ If you want to know how to set up admin permissions, you can read the SourceMod 
 
 
 # Configuration
-WIP
+The main config file `addons/sourcemod/configs/ultra_vip_main.cfg` contains documentation explaining how to configure the plugin.
+For a more detailed explanation, see [the configuration guide]().
